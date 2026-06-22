@@ -42,7 +42,7 @@
     height=165
     align="center"
     alt="GitHub Stats"
-    src="https://github-readme-stats.vercel.app/api/?username=JuaanReis&show_icons=true&count_private=true&rank_icon=github&theme=chartreuse-dark&font=Iosevka"
+    src="https://github-readme-stats.vercel.app/api/?username=JuaanReis&show_icons=true&count_private=true&theme=chartreuse-dark&font=Iosevka"
   /> &nbsp; &nbsp; &nbsp; &nbsp;
   <img
     height=165
