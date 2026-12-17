@@ -65,6 +65,7 @@
   <samp><b>Most commonly used languages:</b></samp>
   <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;"><br>
     <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" />
+    <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" />
     <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
     <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
     <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
@@ -78,6 +79,8 @@
   <a href="https://github.com/JuaanReis/vorin"><img src="https://img.shields.io/badge/Vorin-⚡Web%20Fuzzer-0d1117?style=for-the-badge&logo=go&logoColor=00ADD8&labelColor=1a1a1a"></a>
   <a href="https://github.com/JuaanReis/pepeScraper"><img src="https://img.shields.io/badge/pepeScraper-🍀4chan%20Scraper-1f1f1f?style=for-the-badge&logo=python&logoColor=white&labelColor=333"></a>
   <a href="https://github.com/JuaanReis/Codivy"><img src="https://img.shields.io/badge/Codivy-repository%20creator-1b1b1b?style=for-the-badge&logo=go&logoColor=white&labelColor=0f0f0f"></a>
+  <a href="https://github.com/JuaanReis/scamlens"><img src="https://img.shields.io/badge/scamlens-🔍Scam%20Lens-1a1a1a?style=for-the-badge&logo=python&logoColor=white&labelColor=333"></a>
+  <a href="https://github.com/JuaanReis/anea"></a><img src="https://img.shields.io/badge/anea-Math%20engine-1f1f1f?style=for-the-badge&logo=python&logoColor=00ADD8&labelColor=0d1117"></a>
 
 </div>
 
